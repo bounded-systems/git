@@ -9,7 +9,7 @@ recovered rather than wedging the repo.
 ## Install
 
 ```sh
-npm install @bounded-systems/git @bounded-systems/env @bounded-systems/proc @bounded-systems/policy @bounded-systems/fs
+npx jsr add @bounded-systems/git @bounded-systems/env @bounded-systems/proc @bounded-systems/policy @bounded-systems/fs
 ```
 
 ## Usage
