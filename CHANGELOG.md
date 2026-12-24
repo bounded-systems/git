@@ -1,5 +1,12 @@
 # @bounded-systems/git
 
+## 0.1.1
+
+### Patch Changes
+
+- 109a3a9: Document the public API. Export the `MinimalSpawnResult` and `SpawnSeam` types, and re-export `PolicyDecision`, `PolicyRole` and `PolicyState` from `@bounded-systems/policy`.
+- cbe274e: Pin `@bounded-systems/env` to `^0.2.0`, `@bounded-systems/fs` and `@bounded-systems/policy` to `^0.2.1` and `@bounded-systems/proc` to `^0.2.3`.
+
 ## 0.1.0
 
 ### Minor Changes
